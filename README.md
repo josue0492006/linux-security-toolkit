@@ -150,3 +150,5 @@ ps aux | grep -iE "nginx|gunicorn|uvicorn|node|python|java|postgres|mysql"
 > 2. **Siempre `kill -15` antes de `kill -9`:** Permite que la aplicación cierre conexiones a bases de datos y libere memoria limpiamente antes de forzar su cierre.
 > 3. **Documenta antes de reiniciar:** Antes de ejecutar un `systemctl restart`, captura los últimos logs (`journalctl` o `tail -n 50`) para que Nivel 2/3 pueda analizar la causa raíz.
 > 4. **Escalamiento limpio:** Todo ticket escalado debe incluir: **hora exacta del evento**, **host/IP afectada**, **salida de comandos ejecutados** y **acciones realizadas**.
+sed -i '1a \\n> 📖 **Guía de procedimientos y laboratorio:** Consulta el [Runbook Operativo y 12 Escenarios de Práctica](./RUNBOOK_NOC_L1.md).' README.md
+grep -n "RUNBOOK_NOC_L1.md" README.md
